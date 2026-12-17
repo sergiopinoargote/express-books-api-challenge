@@ -195,29 +195,32 @@ Documentación de la entrega
 Conserven las consignas de este README y completen la siguiente sección con los datos de su equipo. No es necesario crear un README nuevo.
 
 Integrantes:
-- Integrante 1: [Nombre y apellido] — [Usuario de GitHub]
-- Integrante 2: [Nombre y apellido] — [Usuario de GitHub]
-Repositorio público de la pareja: [URL del repositorio]
+- Sergio Adrian Pinoargote Macias — sergiopinoargote
+
+Repositorio público: https://github.com/sergiopinoargote/express-books-api-challenge
 
 Video explicativo: [URL del video]
 
-Endpoints implementados: [Indiquen los endpoints resueltos y describan brevemente su funcionamiento.]
+Endpoints implementados:
+- GET /books: devuelve todos los libros (200).
+- GET /books/:id: busca un libro por ID (200, 400 o 404).
+- POST /books: valida title y author y crea un libro (201 o 400).
 
-Dificultades y aprendizajes: [Expliquen brevemente qué dificultades encontraron y cómo las resolvieron.]
+Dificultades y aprendizajes: escribí /book en lugar de /books (404), usé id sin declararlo (500) y dejé una llave sin cerrar (SyntaxError). Aprendí a leer los errores en la terminal del servidor.
 
 Las instrucciones de instalación y ejecución ya están incluidas en este README. Si modifican la configuración del proyecto, actualícenlas para que cualquier persona pueda clonar y ejecutar su entrega.
 ✅ Checklist antes de entregar
 - [ ] Creamos un único repositorio público a partir de la plantilla.
 - [ ] Trabajamos mediante Pair Programming, alternando roles y resolviendo juntos las cuatro consignas.
-- [ ] El proyecto se instala con npm ci y el servidor se inicia correctamente.
-- [ ] Las cuatro consignas están resueltas en el mismo proyecto.
-- [ ] Los tres endpoints devuelven las respuestas y los status correspondientes.
-- [ ] Se validan los datos recibidos mediante params y body.
-- [ ] Los libros nuevos tienen identificadores únicos.
-- [ ] El middleware registra las peticiones y permite que continúen.
-- [ ] Probamos casos exitosos y casos de error.
+- [✅] El proyecto se instala con npm ci y el servidor se inicia correctamente.
+- [✅] Las cuatro consignas están resueltas en el mismo proyecto.
+- [✅] Los tres endpoints devuelven las respuestas y los status correspondientes.
+- [✅] Se validan los datos recibidos mediante params y body.
+- [✅] Los libros nuevos tienen identificadores únicos.
+- [✅] El middleware registra las peticiones y permite que continúen.
+- [✅] Probamos casos exitosos y casos de error.
 - [ ] El repositorio público de la pareja contiene el proyecto completo y actualizado.
-- [ ] El código no incluye node_modules/ y cuenta con commits descriptivos.
+- [✅] El código no incluye node_modules/ y cuenta con commits descriptivos.
 - [ ] El README contiene las instrucciones para ejecutar el proyecto, los datos del equipo y el enlace al video.
 - [ ] El video explica el código, muestra las pruebas y cuenta con la participación de ambos integrantes.
 - [ ] Los enlaces al repositorio y al video son accesibles para el equipo docente.
