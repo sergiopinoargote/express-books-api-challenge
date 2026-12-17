@@ -3,6 +3,12 @@ const express = require("express");
 const app = express();
 const PORT = 3000;
 
+// Consigna $ - Middleware global
+app.use((req, res, next) => {
+  console.log(`${req.method} ${req.url} - ${new Date().toISOString()}`);
+  next();
+});
+
 app.use(express.json());
 
 let books = [
