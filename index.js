@@ -3,7 +3,7 @@ const express = require("express");
 const app = express();
 const PORT = 3000;
 
-// Consigna $ - Middleware global
+// Consigna 4 - Middleware global
 app.use((req, res, next) => {
   console.log(`${req.method} ${req.url} - ${new Date().toISOString()}`);
   next();
@@ -17,8 +17,6 @@ let books = [
 ];
 
 let nextId = 3;
-
-// TODO: Consigna 4 - Middleware global
 
 // TODO: Consigna 1 - GET /books
 
