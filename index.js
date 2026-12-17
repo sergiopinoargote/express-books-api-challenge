@@ -23,7 +23,7 @@ app.get("/books", (req, res) => {
   res.status(200).json(books);
 });
 
-// Consigna 2 - GET /books/:id, guada y sube:
+// Consigna 2 - GET /books/:id
 app.get("/books/:id", (req, res) => {
   const id = Number(req.params.id); // aquí se declara id
 
