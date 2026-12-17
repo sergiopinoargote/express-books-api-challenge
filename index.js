@@ -42,7 +42,23 @@ app.get("/books/:id", (req, res) => {
 });
 
 
-// TODO: Consigna 3 - POST /books
+// consigna 3 POST /books
+app.post("/books", (req, res) => {
+  const { title, author } = req.body ?? {};
+
+  if (
+    typeof title !== "string" || title.trim() === "" ||
+    typeof author !== "string" || author.trim() === ""
+  ) {
+    return res.status(400).json({ error: "title y author son obligatorios" });
+  }
+
+  const newBook = { id: nextId, title, author };
+  books.push(newBook); // lo agrega al array
+  nextId++; // el proximo libro tendra otro ID
+
+  res.status(201).json(newBook);
+});
 
 app.listen(PORT, () => {
   console.log(`Servidor corriendo en http://localhost:${PORT}`);
