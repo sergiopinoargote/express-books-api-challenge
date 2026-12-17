@@ -18,11 +18,29 @@ let books = [
 
 let nextId = 3;
 
+// Consigna 1 - GET /books
 app.get("/books", (req, res) => {
   res.status(200).json(books);
 });
 
-// TODO: Consigna 2 - GET /books/:id
+// 1. convierte req.params.id a numero com number()
+
+app.get("/books/:id", (req, res) => {
+  const id = Number(req.params.id); // aquí se declara id
+
+  if (!Number.isInteger(id) || id <= 0) {
+    return res.status(400).json({ error: "ID inválido" });
+  }
+
+  const book = books.find((b) => b.id === id);
+
+  if (!book) {
+    return res.status(404).json({ error: "Libro no encontrado" });
+  }
+
+  res.status(200).json(book);
+});
+
 
 // TODO: Consigna 3 - POST /books
 
