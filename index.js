@@ -23,8 +23,7 @@ app.get("/books", (req, res) => {
   res.status(200).json(books);
 });
 
-// 1. convierte req.params.id a numero com number()
-
+// Consigna 2 - GET /books/:id, guada y sube:
 app.get("/books/:id", (req, res) => {
   const id = Number(req.params.id); // aquí se declara id
 
