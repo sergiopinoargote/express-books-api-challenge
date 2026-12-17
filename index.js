@@ -18,7 +18,9 @@ let books = [
 
 let nextId = 3;
 
-// TODO: Consigna 1 - GET /books
+app.get("/books", (req, res) => {
+  res.status(200).json(books);
+});
 
 // TODO: Consigna 2 - GET /books/:id
 
